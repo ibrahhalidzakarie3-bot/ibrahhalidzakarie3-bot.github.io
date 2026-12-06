@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.odashop.app",
+        "sha256_cert_fingerprints": ["FC:7A:73:F3:90:6C:22:3F:25:6E:C9:A1:C6:93:CE:E1:5F:9F:CC:E7:40:86:BC:18:0B:66:86:F8:24:F7:D1:95"]
+      }
+    }]
